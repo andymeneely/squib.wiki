@@ -6,7 +6,7 @@
 
 **Getting Started**
   * [[Part 0: Learn Ruby]]
-  * [[Part 1: Zero to Game](Getting-Started:-Zero-to-Game)]
+  * [[Part 1: Zero to Game]]
   * [[Part 2: The Power of Layouts]]
 
 **Real Project Histories**
