@@ -38,6 +38,7 @@
   * [[Autobuild with Guardfiles]]
   * [[Wireframing with an SVG Editor]]
   * [[Front to Back Printing]]
+  * [[Versioning Practices]]
 
 **Tools**
   * [[Squib + Git]]
