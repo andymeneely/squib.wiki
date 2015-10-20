@@ -9,6 +9,20 @@
   * [[Part 1: Zero to Game]]
   * [[Part 2: The Power of Layouts]]
 
+**Important**
+  * [[Squib Thinks In Arrays]]
+  * [[Sane Defaults]]
+
+**Advanced Squibbing**
+  * [[The Mighty text Method]]
+  * [[Layouts By Example]]
+  * [[Manipulating PNGs]]
+  * [[Manipulating SVGs]]
+  * [[Vector back end]]
+  * [[Rendering both BW and Color]]
+  * [[Colors]]
+  * [[Configuration Options]]
+
 **Real Project Histories**
   * [[Project Spider Monkey]]
   * [[Junk Land]]
@@ -22,6 +36,8 @@
   * [[Autoscale Fonts]]
   * [[Marketing Materials]]
   * [[Autobuild with Guardfiles]]
+  * [[Wireframing with an SVG Editor]]
+  * [[Front to Back Printing]]
 
 **Tools**
   * [[Squib + Git]]
