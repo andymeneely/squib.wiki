@@ -27,5 +27,5 @@
   * [[Squib + SublimeText]]
   * [[Squib + GoogleDrive]]
 
-**Gallery**
+**[[Gallery]]**
   
