@@ -14,6 +14,7 @@
   * [[Junk Land]]
 
 **Squiblets**
+  * [[Category specific template text]]
   * [[One Icon Per Location]]
   * [[One Location, Multiple Icons]]
   * [[Google Sheets CSV Export]]
