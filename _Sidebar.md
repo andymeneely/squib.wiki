@@ -39,6 +39,9 @@
   * [[Wireframing with an SVG Editor]]
   * [[Front to Back Printing]]
   * [[Versioning Practices]]
+  * [[Icon Library: FontAwesome]]
+  * [[Icon Library: GameIcons]]
+  * [[Combining Multiple Columns]]
 
 **Tools**
   * [[Squib + Git]]
