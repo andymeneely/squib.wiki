@@ -31,7 +31,7 @@
   * [[Category specific template text]]
   * [[One Icon Per Location]]
   * [[One Location, Multiple Icons]]
-  * [[Automatic-Google-Sheets-CSV-Export]]
+  * [Google Sheets](Automatic-Google-Sheets-CSV-Export)
   * [[Rake Rendering Modes]]
   * [[Autoscale Fonts]]
   * [[Marketing Materials]]
