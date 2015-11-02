@@ -4,15 +4,18 @@
   * [[Linux]]
   * [[Cygwin]]
 
+---
 **Getting Started**
   * [[Part 0: Learn Ruby]]
   * [[Part 1: Zero to Game]]
   * [[Part 2: The Power of Layouts]]
 
+---
 **Important**
   * [[Squib Thinks In Arrays]]
   * [[Sane Defaults]]
 
+---
 **Advanced Squibbing**
   * [[The Mighty text Method]]
   * [[Layouts By Example]]
@@ -23,15 +26,17 @@
   * [[Colors]]
   * [[Configuration Options]]
 
+---
 **Real Project Histories**
   * [[Project Spider Monkey]]
   * [[Junk Land]]
 
+---
 **Squiblets**
   * [[Category specific template text]]
   * [[One Icon Per Location]]
   * [[One Location, Multiple Icons]]
-  * [[Google Sheets CSV Export]]
+  * [[Automatic-Google-Sheets-CSV-Export]]
   * [[Rake Rendering Modes]]
   * [[Autoscale Fonts]]
   * [[Marketing Materials]]
@@ -43,10 +48,12 @@
   * [[Icon Library: GameIcons]]
   * [[Combining Multiple Columns]]
 
+---
 **Tools**
   * [[Squib + Git]]
   * [[Squib + SublimeText]]
   * [[Squib + GoogleDrive]]
 
+---
 **[[Gallery]]**
   
