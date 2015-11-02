@@ -1,13 +1,11 @@
-**Installation**
-  * [[Windows]]
-  * [[Mac OSX]]
-  * [[Linux]]
-  * [[Cygwin]]
+**Installation**  
+[[Windows]] [[OSX]] [[Linux]] [[Cygwin]]
 
-**Getting Started**
+**Getting Started**  
   * [[Part 0: Learn Ruby]]
   * [[Part 1: Zero to Game]]
   * [[Part 2: The Power of Layouts]]
+  * [[Part 3: Perfecting Your Workflow]]
 
 **Important**
   * [[Squib Thinks In Arrays]]
