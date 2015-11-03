@@ -8,9 +8,9 @@ If you want those things, then I have news for you. I think you *are* a programm
 
 Squib is a Ruby library. To learn Squib, you will need to learn Ruby. There is no getting around that fact. Don't fight it, embrace it.
 
-Fortunately, Squib doesn't really require tons of Ruby-fu to get going. I personally find Ruby's syntax natural and concise.
+Fortunately, Squib doesn't really require tons of Ruby-fu to get going. And I've done my best to keep to Ruby's own philosophy that programming in it should be a delight, not a chore. 
 
-Doubly fortunately, Ruby is wonderfully rich in features and very expressive in its syntax. Ruby has a vibrant, friendly community (much like tabletop game designers!). Ruby is the language of choice for many new programmers, including many universities. Plus, resources for learning how code is ubiquitous on the Internet.
+Doubly fortunately, Ruby is wonderfully rich in features and very expressive in its syntax. Ruby has a vibrant, friendly community (much like tabletop game designers!). Ruby is the language of choice for many new programmers, including many universities. On the flip side, Ruby is "industrial strength", so it really can do just about anything you need it to. Plus, resources for learning how code is ubiquitous on the Internet.
 
 In this article, we'll go over some topics that you will undoubtedly want to pick up if you're new to programming or just new to Ruby.
 
