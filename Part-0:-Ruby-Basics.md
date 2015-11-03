@@ -36,6 +36,13 @@ Let's get a few things out of the way. When you are out there searching the inte
 
 # Ruby Learning Resources
 
+[CodeSchool's TryRuby](https://www.codeschool.com/courses/try-ruby). This is one of my favorites. It's pretty basic but it walks you through the exercises interactively and through challenges.
+
+[RubyMonk.com](https://rubymonk.com/). An interactive explanation through Ruby. Gets a bit philosophical, but hey, what else would you expect from a monk??
+
 [Ruby's Own Website: Getting Started](https://www.ruby-lang.org/en/documentation/quickstart/)
 This will take you through the basics of programming in Ruby. It works mostly from the Interactive Ruby shell `irb`, which is pretty helpful for seeing how things work and what Ruby syntax looks like.
+
+[Why's Poignant Guide to Ruby](http://poignant.guide/) No list of Ruby resources is complete without a reference to this, well, poignant guide to Ruby.
+
 
