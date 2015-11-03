@@ -2,7 +2,7 @@
 [[Windows]] [[OSX]] [[Linux]] [[Cygwin]]
 
 **Getting Started**  
-  * [[Part 0: Learn Ruby]]
+  * [[Part 0: Ruby Basics]]
   * [[Part 1: Zero to Game]]
   * [[Part 2: The Power of Layouts]]
   * [[Part 3: Perfecting Your Workflow]]
