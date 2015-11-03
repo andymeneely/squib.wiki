@@ -27,6 +27,7 @@ Let's get a few things out of the way. When you are out there searching the inte
   * Ruby Arrays, so that the range parameter makes more sense
   * Strings, variables, and symbols
   * If you are using Excel or CSV, then Ruby hashes are worth a glance.
+  * Editing Yaml. Yaml is not Ruby *per se*, but it's a data format common in the Ruby community and Squib uses it in a couple of places (e.g. layouts and the configuration file)
 
 # Other Important Programming Skills
   * Command line basics
