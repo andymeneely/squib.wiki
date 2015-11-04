@@ -12,7 +12,7 @@ Doubly fortunately, Ruby is wonderfully rich in features and expressive in its s
 
 In this article, we'll go over some topics that you will undoubtedly want to pick up if you're new to programming or just new to Ruby.
 
-# What You DON'T Need To Know for Squib
+# What You DON'T Need To Know about Ruby for Squib
 
 Let's get a few things out of the way. When you are out there searching the interwebs for solutions to your problems, you will *not* need to learn anything about the following things:
   * **Rails**. Ruby on Rails is a heavyweight framework for web development (awesome in its own way, but not relevant to learning Ruby). Squib is about scripting, and will never be a web app.
@@ -54,7 +54,7 @@ The text editor is a programmer's most sacred tool. It's where we live, and it's
   
 There are a ton of other things that these editors will do for you. If you're just starting out, don't worry so much about customizing your editor just yet. Work with it for a while and get used to the defaults. After 30+ hours in the editor, only then should you consider installing plugins and customizing options to fit your preferences.
 
-## Command line basics.** 
+## Command line basics.
 
 The way that most Ruby programming is done is through the command line. Depending on your operating system, you'll have a few options. 
   * On Macs, you've got the Terminal, which is essentially a Unix shell in Bash (Bourne-Again SHell). This has an amazing amount of customization possible with a long history in the Linux/Unix/BSD world. 
