@@ -76,7 +76,9 @@ This might seem arcane at first, but the command line is the single most powerfu
 
 To me, the most important word in all of software development is *incremental*. When you're climbing up a mountain by yourself, do you wait to put in anchors until you reach the summit? No!! You anchor yourself along the way frequently so that when you fall, it's not very far.
 
-In programming, you need to be running your code often. Very often. In an expressive language like Ruby, you should be running your code every 60-90 seconds (seriously). Why? Because if you make a mistake, then you know that you made it in the last 60-90 seconds, and your problem is that much easier to solve. How much code can you write in 60-90 seconds? Maybe 1-5 lines, for fast typists. Think of it this way: the longer you go without running your code, the more debt you're accruing because it will take longer to fix all the bugs you haven't fixed yet.
+In programming, you need to be running your code often. Very often. In an expressive language like Ruby, you should be running your code every 60-90 seconds (seriously). Why? Because if you make a mistake, then you know that you made it in the last 60-90 seconds, and your problem is that much easier to solve. Solving one bug might take two minutes, but solving three bugs will take 20 (empirical studies have actually backed this up).
+
+How much code can you write in 60-90 seconds? Maybe 1-5 lines, for fast typists. Think of it this way: the longer you go without running your code, the more debt you're accruing because it will take longer to fix all the bugs you haven't fixed yet.
 
 That means your code should be stable very often. You'll pick up little tricks here and there. For example, whenever you type a `(`, you should immediately type a `)` afterward and edit in the middle (some text editors even do this for you). Likewise, after every `do` you should type `end` (that's a Ruby thing). Tricks like that are all about reducing what you have to remember so that you can keep your code stable.
 
