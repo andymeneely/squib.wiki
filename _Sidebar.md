@@ -6,9 +6,9 @@
   * [[Part 1: Zero to Game]]
   * [[Part 2: The Power of Layouts]]
   * [[Part 3: Perfecting Your Workflow]]
+  * [[Get Help]]
 
 **Important**
-  * [[Get Help]]
   * [[Squib Thinks In Arrays]]
   * [[Sane Defaults]]
 
