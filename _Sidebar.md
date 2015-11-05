@@ -8,6 +8,7 @@
   * [[Part 3: Perfecting Your Workflow]]
 
 **Important**
+  * [[Get Help]]
   * [[Squib Thinks In Arrays]]
   * [[Sane Defaults]]
 
