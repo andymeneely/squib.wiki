@@ -86,6 +86,14 @@ With Squib, you'll be doing one other thing: checking your output. Make sure you
 
 So, just to recap: your edit-run-check cycle should be *very* short. As a result, you'll have lots of windows open when working with Squib. You'll have a text editor to edit your source code, your spreadsheet (if you're working with one), a command line prompt, and a preview of your image files. (And now you understand more about why computer geeks have multiple monitors!)
 
+## Plan to Fail
+
+If you get to a point where you can't possibly figure out what's going on that means one thing.
+
+You're human.
+
+Everyone runs into bugs they can't fix. Everyone. Take a break. Put it down. Talk about it out loud. And then, of course, you can always [Get Help].
+
 # Ruby Learning Resources
 
 Here are some of my favorite resources for getting started with Ruby. A lot of them assume you are also new to programming in general. They do cover material that isn't very relevant to Squib, but that's okay - learning is never wasted, only squandered.
