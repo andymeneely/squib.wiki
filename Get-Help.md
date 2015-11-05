@@ -1,4 +1,4 @@
-There are lots of people using Squib already. They've run into trouble, asked, and got help.
+There are lots of people using Squib already. They've run into trouble, asked someone, and got help. Don't be shy!
 
 If you've gone through this wiki, the [docs](http://andymeneely.github.io/squib/doc/file.README.html), and [samples](https://github.com/andymeneely/squib/tree/master/samples) and still have questions, here are some other places to get help.
 
