@@ -1,3 +1,5 @@
+# Install from rubyinstaller.org
+
   1. Head over to http://rubyinstaller.org and get the latest Ruby.
   2. Install Ruby, making sure to indicate you add Ruby to your PATH
   3. Open up a Command Prompt (Start Menu, type `cmd`)
