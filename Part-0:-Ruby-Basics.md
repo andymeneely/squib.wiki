@@ -92,7 +92,7 @@ If you get to a point where you can't possibly figure out what's going on that m
 
 You're human.
 
-Everyone runs into bugs they can't fix. Everyone. Take a break. Put it down. Talk about it out loud. And then, of course, you can always [Get Help].
+Everyone runs into bugs they can't fix. Everyone. Take a break. Put it down. Talk about it out loud. And then, of course, you can always [[Get Help]].
 
 # Ruby Learning Resources
 
