@@ -1,5 +1,5 @@
 All Squib methods have two very important properties
-  * Everything is an option.
+  * Everything is optional, i.e. *everything* has a default value if not specified.
   * Defaults are as sane as we can make them.
 
 For example, this is totally valid Squib code:
