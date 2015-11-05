@@ -13,6 +13,7 @@ Squib::Deck.new do
   save_png
 end
 ```
+To see the output of this, go check out the [Sane Defaults gist](https://gist.github.com/andymeneely/b7029b6a1c5bf87c063a)
 
 The defaults I chose for those are:
   * `rect` will draw a rectangle around the edges of the deck
