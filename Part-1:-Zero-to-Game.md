@@ -191,7 +191,7 @@ end
 
 The file `_output/output.pdf` gets created now. Note that we *don't* want to print out the bleed area, as that is for the printing process, so we add a 1/8-inch trim (Squib defaults to 300ppi, so 300/8=37.5). The `save_pdf` defaults to 8.5x11 piece of landscape paper, and arranges the cards in rows - ready for you to print out and play!
 
-If you're working with version control, I recommend committing multiples throughout this process. At this stage, I recommend creating a tag when you are ready to print something out so you know what version precisely you printed out.
+If you're working with version control, I recommend committing multiple times throughout this process. At this stage, I recommend creating a tag when you are ready to print something out so you know what version precisely you printed out.
 
 # To the table!
 
