@@ -116,7 +116,7 @@ text str: ['Zombie', 'Robot'], layout: 'title'
 text str: ['Zombie', 'Robot'], layout: ['title','title']
 ```
 
-Ok back to the game. We COULD just put our data into literal arrays. But that's considered back programming practice (called *hard-coding*, where you put data  directly into your code). Instead, let's make use of our CSV data file.
+Ok back to the game. We COULD just put our data into literal arrays. But that's considered bad programming practice (called *hardcoding*, where you put data  directly into your code). Instead, let's make use of our CSV data file.
 
 What the `csv` command does here is read in our file and create a hash of arrays. Each array is a column in the table, and the header to the colum is the key to the hash. To see this in action, check it out on Ruby's interactive shell (`irb`):
 
@@ -139,7 +139,7 @@ Squib::Deck.new cards: 4, layout: 'economy.yml' do
 end
 ```
 
-**BUT!** What if we change the number of total cards in the deck? We won't always have 4 cards (i.e. the number 4 is hard-coded). Instead, let's read in the data outside of our `Squib::Deck.new` and then create the deck size based on that:
+**BUT!** What if we change the number of total cards in the deck? We won't always have 4 cards (i.e. the number 4 is hardcoded). Instead, let's read in the data outside of our `Squib::Deck.new` and then create the deck size based on that:
 
 ```ruby
 require 'squib'
