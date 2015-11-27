@@ -26,7 +26,7 @@ Go ahead and put "Familiar Fights" in the IDEAS.md file. [Why all the .md files?
 
 If you're using Git or other version control, now's a good time to commit. See [Squib+Git](Squib + Git).
 
-If you want to know what all of those files we just created are, check out [`squib new` explained].
+If you want to know what all of those files we just created are, check out [[squib new explained]].
 
 # Data or Layout?
 
