@@ -1,10 +1,3 @@
-*Under construction*
-* Start with a very basic game idea - like set collection or something
-* Put together some example cards in a CSV
-* Get some basic artwork loaded
-* Change-run-refactor-run
-* Change our minds about the cards and data
-
 # Prototyping with Squib
 Squib is all about being able to change your mind quickly. Change data, change layout, change artwork, change text. But where do we start? What do we work on first?
 
