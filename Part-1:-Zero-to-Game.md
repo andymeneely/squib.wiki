@@ -191,6 +191,8 @@ end
 
 The file `_output/output.pdf` gets created now. Note that we *don't* want to print out the bleed area, as that is for the printing process, so we add a 1/8-inch trim (Squib defaults to 300ppi, so 300/8=37.5). The `save_pdf` defaults to 8.5x11 piece of landscape paper, and arranges the cards in rows - ready for you to print out and play!
 
+If you're working with version control, I recommend committing multiples throughout this process. At this stage, I recommend creating a tag when you are ready to print something out so you know what version precisely you printed out.
+
 # To the table!
 
 Squib's job is done, for at least this prototype anyway. Now let's print this sheet out and make some cards!
@@ -202,9 +204,9 @@ My recommended approach is to get the following:
 
 Print your cards out on regular office paper. Cut them along the trim lines. Also, cut your cardstock (maybe a tad smaller than 2.5x3.5) and sleeve them. I will often color-code my cardstock backs in prototypes so I can easily tell them apart. Put the cards into the sleeves. You've got your deck!
 
-Now the most important part: play it. When you think of a rule change or card clarification, just pull the paper out of the sleeve and write on the card. These cards are short-lived anyway - you're gonna make a new prototype pretty soon anyway.
+Now the most important part: play it. When you think of a rule change or card clarification, just pull the paper out of the sleeve and write on the card. These card print-outs are short-lived anyway.
 
-When you playtest, take copious notes. If you want, you can keep those notes in the PLAYTESTING.md file. 
+When you playtest, take copious notes. If you want, you can keep those notes in the PLAYTESTING.md file.
 
 # Next up...
 
