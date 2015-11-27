@@ -151,7 +151,7 @@ Squib::Deck.new cards: data['name'].size, layout: 'economy.yml' do
 end
 ```
 
-So now we've got our data, let's replace all of our other hard-coded data from before with their corresponding arrays:
+So now we've got our data, let's replace all of our other hardcoded data from before with their corresponding arrays:
 
 ```ruby
 require 'squib'
@@ -168,7 +168,7 @@ Squib::Deck.new cards: data['name'].size, layout: 'economy.yml' do
 end
 ```
 
-Awesome! Now we've got our all of our cards prototyped out. Let's add two more call before we bring this to the table:
+Awesome! Now we've got our all of our cards prototyped out. Let's add two more calls before we bring this to the table:
   * `save_pdf` that stitches our images out to pdf
   * A version number, based on today's date
 
