@@ -8,7 +8,7 @@ In this series of guides, we'll introduce you to Squib's key features. We'll tak
 # Get Installed and Set Up
 The ordinary installation is just `gem install squib`. See the [[Windows]], [[OSX]], and [[Linux]] pages for installation nuances and idiosyncracies for each operating system.
 
-This guide also assumes you've got some basic Ruby experience, and you've got your tools set up (i.e. text editor, command line, image preview, etc). See [Part 0: Ruby Basics](Part-0:-Ruby-Basics.md) to see my recommendations.
+This guide also assumes you've got some basic Ruby experience, and you've got your tools set up (i.e. text editor, command line, image preview, etc). See [Part 0: Ruby Basics](Part 0: Ruby Basics) to see my recommendations.
 
 # Our Idea: Familiar Fights
 Let's start with an idea for a game: Familiar Fights. Let's say we want to have players fight each other based on collecting cards that represent their familiars, each with different abilities. We'll have two factions: drones and humans. Each card will have some artwork in it, and some text describing their powers.
