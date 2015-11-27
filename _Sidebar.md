@@ -11,6 +11,7 @@
 **Important**
   * [[Squib Thinks In Arrays]]
   * [[Sane Defaults]]
+  * [Markdown Files](Why-Markdown)
 
 **Advanced Squibbing**
   * [[The Mighty text Method]]
@@ -48,4 +49,3 @@
   * [[Squib + GoogleDrive]]
 
 **[[Gallery]]**
-  
