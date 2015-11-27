@@ -1,11 +1,10 @@
-**Installation**  
-[[Windows]] [[OSX]] [[Linux]] [[Cygwin]]
+**Installation:** [[Windows]] [[OSX]] [[Linux]] [[Cygwin]]
 
 **Getting Started**  
   * [[Part 0: Ruby Basics]]
   * [[Part 1: Zero to Game]]
-  * [[Part 2: The Power of Layouts]]
-  * [[Part 3: Perfecting Your Workflow]]
+  * [[Part 2: Iconography]]
+  * [[Part 3: Workflows]]
   * [[Get Help]]
 
 **Important**
