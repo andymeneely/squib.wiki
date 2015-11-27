@@ -103,7 +103,7 @@ A few things to note:
 Ok now we've got a basic card. But we only have one. The real power of Squib is the ability to customize things *per card*. So if we, say, want to have two different titles on two different cards, our `text` call will look like this:
 
 ```ruby
-text: str: ['Zombie', 'Robot'], layout: 'title'
+text str: ['Zombie', 'Robot'], layout: 'title'
 ```
 When Squib gets this, it will:
   * See that the `str:` option has an array, and put `'Zombie'` on the first card and `'Robot'` on the second.
@@ -112,8 +112,8 @@ When Squib gets this, it will:
 So technically, these two lines are equivalent:
 
 ```ruby
-text: str: ['Zombie', 'Robot'], layout: 'title'
-text: str: ['Zombie', 'Robot'], layout: ['title','title']
+text str: ['Zombie', 'Robot'], layout: 'title'
+text str: ['Zombie', 'Robot'], layout: ['title','title']
 ```
 
 Ok back to the game. We COULD just put our data into literal arrays. But that's considered back programming practice (called *hard-coding*, where you put data  directly into your code). Instead, let's make use of our CSV data file.
