@@ -22,9 +22,9 @@ $ ls
 ABOUT.md	Gemfile		PNP NOTES.md	Rakefile	_output		config.yml	deck.rb		layout.yml
 ```
 
-Go ahead and put "Familiar Fights" in the IDEAS.md file. [Why all the .md files?](Why-Markdown.md)
+Go ahead and put "Familiar Fights" in the IDEAS.md file. [Why all the .md files?](Why Markdown)
 
-If you're using Git or other version control, now's a good time to commit. [Squib+Git](Squib+Git).
+If you're using Git or other version control, now's a good time to commit. See [Squib+Git](Squib + Git).
 
 If you want to know what all of those files we just created are, check out [`squib new` explained].
 
