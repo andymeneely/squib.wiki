@@ -10,7 +10,7 @@ In the previous guide, we walked you through the basics of going from ideas in y
 
 A common piece of advice in the prototyping world is "Don't worry about artwork, just focus on the game and do the artwork later". That's good advice, but a bit over-simplified. What folks usually mean by "artwork" is really "illustration", like the oil painting of a wizard sitting in the middle of the card or the intricate border around the edges.
 
-But games are more than just artwork with text - they're a system of rules that need to be efficiently conveyed to the players. They're a *visual language*. When players are new to your game, the layout of the cards need to facilitate learning. When players are competing in their 30th game, though, they need the cards to maximize usability by reducing their memory load, moving gameplay along efficiently, and provide an overall aesthetic that conveys the game theme. That's what graphic design is all about, and that's much harder than commissioning an illustration.
+But games are more than just artwork with text - they're a system of rules that need to be efficiently conveyed to the players. They're a *visual language*. When players are new to your game, the layout of the cards need to facilitate learning. When players are competing in their 30th game, though, they need the cards to maximize usability by reducing their memory load, moving gameplay along efficiently, and provide an overall aesthetic that conveys the game theme. That's what graphic design is all about, and requires a game designer's attention much more than commissioning an illustration.
 
 Developing the visual language on your cards is not a trivial task. It's one that takes a lot of iteration, feedback, testing, improvement, failure, small successes, and reverse-engineering. It's something you should consider in your prototype early on. It's also a series of decisions that don't necessarily require artistic ability - just an intentional effort applied to usability.
 
@@ -34,7 +34,18 @@ But Dominion's gameplay is much different: instead of going through tons of diff
 
 # How Squib Supports Iconography
 
-  * `svg` method, and all of its features like scaling, ID-specific rendering, direct XML manipulation, and all that the SVG file format has to offer
-  * `png` method, and all of its features like blending operators, alpha transparency,
+Squib is good for supporting any kind of layout you can think of, but it's also good for supporting multiple ways of translating your data into icons on cards. Here are some ways that Squib provides support for your ever-evolving iconography:
 
-# Back to the Example
+  * `svg` method, and all of its features like scaling, ID-specific rendering, direct XML manipulation, and all that the SVG file format has to offer
+  * `png` method, and all of its features like blending operators, alpha transparency, and masking
+  * Layout files allow multiple icons for one data column
+  * Layout files also have the `extends` feature that allows icons to inherit details from each other
+  * The `range` option on `text`, `svg`, and `png` allows you to
+  * Ruby provides neat ways of aggregating data with `inject`, `map`, and `zip` that supports iconography
+
+# Back to the Example: Drones vs. Humans
+
+Ok, let's go back to our running example, project `arctic-lemming` from Part 1. We created cards for playtesting, but we never put down the faction for each card. That's a good candidate for an icon.
+
+```ruby
+```
