@@ -47,5 +47,62 @@ Squib is good for supporting any kind of layout you can think of, but it's also 
 
 Ok, let's go back to our running example, project `arctic-lemming` from Part 1. We created cards for playtesting, but we never put down the faction for each card. That's a good candidate for an icon.
 
+Let's get some stock icons for this exercise. For this example, I went to http://game-icons.net. I set my foreground color to black, and background to white. I then  downloaded "auto-repair.svg" and "backup.svg". I'm choosing not to rename the files so that I can find them again on the website if I need to. (If you want to know how to do this process DIRECTLY from Ruby, and not going to the website, check out my *other* Ruby gem called [game_icons](https://github.com/andymeneely/game_icons) - it's tailor-made for Squib!)
+
+When we were brainstorming our game, we placed one category of icons in a single column ("faction"). Presumably, one would want the faction icon to be in the same place on every card, but a different icon depending on the card's faction. There are a couple of ways of accomplishing this in Squib. First, here some less-than-clean ways of doing it.
+
+
 ```ruby
+#TODO write some bad examples here
 ```
+
+**BUT!** That's a lot of hardcoding of data. That's what layouts are for. Now, we've already specified a layout file in our prior example. Fortunately, Squib supports *multiple* layout files, which get combined into a single set of layout styles. So, we could instead do something like this:
+
+```ruby
+Squib::Deck.new cards: data['name'].size, layout: ['economy.yml', '_part2_01_factions.yml'] do
+  # *snip* our other stuff from before - see the Gist for full examples
+  svg layout: data['faction']
+  # *snip*
+end
+```
+
+And then the layout file might look something like this:
+
+```YAML
+human:
+  x: 75
+  y: 75
+  width: 75
+  height: 75
+  file: backup.svg
+drone:
+  x: 75
+  y: 75
+  width: 75
+  height: 75
+  file: auto-repair.svg
+```
+
+Go ahead and rebuild your cards. You should see icons in the upper-right.
+
+**BUT!** There's a very important software design principle we're violating here. It's called DRY: Don't Repeat Yourself. In making the above layout file, I hit copy and paste. What happens later when we change our mind and want to move the faction icon!?!? We have to change TWO numbers. Blech.
+
+There's a better way: `extends`
+
+The layout files in Squib also support a special keyword, `extends`, that allows us to "copy" (or "inherit") another style onto our own, and then we can override as we see fit. Thus, the following layout is a bit more DRY:
+
+```YAML
+faction:
+  x: 75
+  y: 75
+  width: 75
+  height: 75
+human:
+  extends: faction
+  file: backup.svg
+drone:
+  extends: faction
+  file: auto-repair.svg
+```
+
+Now, when we want to add a new faction - we don't have to copy-pasta any code! We just extend from faction and call in our new file. Suppose we add a new faction that needs a bigger icon - we can define our own `width` and `height` beneath the `extends` that will override the parent values of 75.

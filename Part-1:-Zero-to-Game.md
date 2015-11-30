@@ -46,7 +46,7 @@ Robot | drone | Draw two cards
 If you're a spreadsheet person, go ahead and put this into Excel (in the above format). Or, if you want to be plaintext-friendly, put it into a comma-separated format (CSV). Like this:
 
 ```CSV
-name,class,power
+name,faction,power
 Ninja,human,"Use the power of another player"
 Pirate,human,"Steal 1 card from another player"
 Zombie,drone,"Take a card from the discard pile"
