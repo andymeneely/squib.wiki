@@ -1,0 +1,80 @@
+Squib is a small operation. And programming is hard. 
+
+So we need testers! In particular, I could use help from people to do the following
+  * Test out new features as I write them
+  * Watch for regression bugs by running their current projects on new Squib code, checking for compatibility issues.
+
+The preferred way of doing this is to connect your repository to my
+
+# For the Impatient
+First, install bundler:
+
+```sh
+$ gem install bundler
+```
+
+Then, in the root of your Squib project, create a file called `Gemfile` (capitalization counts). Put this in it:
+
+```ruby
+source 'https://rubygems.org'
+
+gem 'squib', git: 'git://github.com/andymeneely/squib', branch: 'master'
+```
+
+Then run:
+```sh
+$ bundle install
+Fetching git://github.com/andymeneely/squib
+Fetching gem metadata from https://rubygems.org/.........
+Fetching version metadata from https://rubygems.org/...
+Fetching dependency metadata from https://rubygems.org/..
+Resolving dependencies...
+Using pkg-config 1.1.6
+Using cairo 1.14.3
+Using glib2 3.0.7
+Using gdk_pixbuf2 3.0.7
+Using mercenary 0.3.5
+Using mini_portile2 2.0.0
+Using nokogiri 1.6.7
+Using pango 3.0.7
+Using rubyzip 1.1.7
+Using roo 2.3.0
+Using rsvg2 3.0.7
+Using ruby-progressbar 1.7.5
+Using squib 0.9.0b from git://github.com/andymeneely/squib (at master)
+Using bundler 1.10.6
+Bundle complete! 1 Gemfile dependency, 14 gems now installed.
+Use `bundle show [gemname]` to see where a bundled gem is installed.
+```
+
+To double-check that you're using the test version of Squib, puts this in your code:
+
+```ruby
+require 'squib'
+puts Squib::VERSION 
+
+# Rest of your Squib code...
+```
+
+# About versioning
+
+
+# About Bundler+RubyGems
+
+The Gemfile is a configuration file (technically it's a Ruby DSL) for a widely-used library in the Ruby community called Bundler. Bundler is a way of managing multiple RubyGems at once, and specifying exactly what you want. 
+
+Bundler is different from RubyGems. Technically, you CAN use RubyGems without Bundler (just gem install and your "require" statements will work), but the Gemfile lets you specify precisely what versions you want, and where to get them. If you're switching between different versions of gems (like with being tester!), then Bundler is the way to go. The Bundler website is here: http://bundler.io/.
+
+# Squib and Gemfile
+
+By convention, your `Gemfile` should be in the root directory of your project. If you did squib new, there will be one created by default. Normally, a Squib project gemfile will look [like this](https://github.com/andymeneely/squib/blob/master/lib/squib/project_template/Gemfile). That just pulls the Squib from RubyGems.
+
+When you run `bundle install`, Bundler will 
+
+But, as a tester, you'll want to switch Bundler to the repo. That would look like this: https://github.com/andymeneely/project-spider-monkey/blob/master/Gemfile. (Just line 4 - ignore the other stuff.) I tend to work with two main branches - dev and master. Master is more stable, dev is more bleeding edge. Problems in the master branch will be a surprise to me, problems in the dev branch probably won't surprise me.
+
+After changing your Gemfile, you'll need to run "bundle install". That will generate a "Gemfile.lock" file - that's Bundler's way of saying exactly what it's planning on using. You don't modify the Gemfile.lock, but you can look at it to see what version of Squib it's locked onto.
+
+Every time you want to pull from my repo, you can just run bundle install. To check what version you're running from within Squib, do print out Squib::VERSION. My pre-releases end with an "a".
+
+Hope that helps!
