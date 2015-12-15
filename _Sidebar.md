@@ -1,4 +1,4 @@
-**Installation:** [[Windows]] [[OSX]] [[Linux]] [[Cygwin]]
+**Install:** [[Windows]] [[OSX]] [[Linux]] [[Cygwin]]
 
 **Getting Started**  
   * [[Part 0: Ruby Basics]]
@@ -46,5 +46,8 @@
   * [[Squib + Git]]
   * [[Squib + SublimeText]]
   * [[Squib + GoogleDrive]]
+
+**Contributing**
+  * [[Beta Testing]]
 
 **[[Gallery]]**
