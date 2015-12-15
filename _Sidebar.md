@@ -14,7 +14,7 @@
 
 **Advanced Squibbing**
   * [[The Mighty text Method]]
-  * [[Layouts By Example]]
+  * [[Layouts]]
   * [[Manipulating PNGs]]
   * [[Manipulating SVGs]]
   * [[Vector back end]]
