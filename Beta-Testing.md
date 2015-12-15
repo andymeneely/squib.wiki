@@ -1,10 +1,9 @@
-Squib is a small operation. And programming is hard. 
+Squib is a small operation. And programming is hard. So we need testers! In particular, I could use help from people to do the following:
 
-So we need testers! In particular, I could use help from people to do the following
   * Test out new features as I write them
   * Watch for regression bugs by running their current projects on new Squib code, checking for compatibility issues.
 
-The preferred way of doing this is to connect your repository to my
+The preferred way of doing this is to get Squib directly from my GitHub repository. Bundler makes this easy.
 
 # For the Impatient
 First, install bundler:
@@ -24,6 +23,11 @@ gem 'squib', git: 'git://github.com/andymeneely/squib', branch: 'master'
 Then run:
 ```sh
 $ bundle install
+```
+
+Your output will look something like this:
+
+```sh
 Fetching git://github.com/andymeneely/squib
 Fetching gem metadata from https://rubygems.org/.........
 Fetching version metadata from https://rubygems.org/...
@@ -51,13 +55,28 @@ To double-check that you're using the test version of Squib, puts this in your c
 
 ```ruby
 require 'squib'
-puts Squib::VERSION 
+puts Squib::VERSION # prints the Squib version to the console when you run this code
 
 # Rest of your Squib code...
 ```
 
-# About versioning
+If you need to know the exact commit of the build, you can see that commit hash in the generated `Gemfile.lock`. That `revision` field will tell you the *exact* version you're using, which can be helpful for debugging. That will look something like this: 
 
+```yml
+remote: git://github.com/andymeneely/squib
+  revision: 440a8628ed83b24987b9f6af66ad9a6e6032e781
+  branch: master
+```
+
+To update to the latest from the repository, run `bundle up`.
+
+To remove pre-release Squib versions, run `gem cleanup squib`. This will also remove old Squib releases. 
+
+# About versions
+
+  * When the version ends in "a" (e.g. `v0.9a`), then the build is "alpha". I could be putting in new code all the time without bumping the version. I try to keep things as stable after every commit, but this is considered the least stable code. (Testing still appreciated here, though.) This is also tracked by my `dev` branch.
+  * For versions ending in "b" (e.g. `v0.9b`), then the build is in "beta". Features are frozen until release, and we're just looking for bug fixes.  This tends to be tracked by the `master` branch in my repository.
+  * I follow the [Semantic Versioning](http://semver.org) as best I can
 
 # About Bundler+RubyGems
 
@@ -65,16 +84,10 @@ The Gemfile is a configuration file (technically it's a Ruby DSL) for a widely-u
 
 Bundler is different from RubyGems. Technically, you CAN use RubyGems without Bundler (just gem install and your "require" statements will work), but the Gemfile lets you specify precisely what versions you want, and where to get them. If you're switching between different versions of gems (like with being tester!), then Bundler is the way to go. The Bundler website is here: http://bundler.io/.
 
-# Squib and Gemfile
+# More about Squib and Gemfile
 
-By convention, your `Gemfile` should be in the root directory of your project. If you did squib new, there will be one created by default. Normally, a Squib project gemfile will look [like this](https://github.com/andymeneely/squib/blob/master/lib/squib/project_template/Gemfile). That just pulls the Squib from RubyGems.
+By convention, your `Gemfile` should be in the root directory of your project. If you did squib new, there will be one created by default. Normally, a Squib project gemfile will look [like this](https://github.com/andymeneely/squib/blob/master/lib/squib/project_template/Gemfile). That configuration just pulls the Squib from RubyGems.
 
-When you run `bundle install`, Bundler will 
-
-But, as a tester, you'll want to switch Bundler to the repo. That would look like this: https://github.com/andymeneely/project-spider-monkey/blob/master/Gemfile. (Just line 4 - ignore the other stuff.) I tend to work with two main branches - dev and master. Master is more stable, dev is more bleeding edge. Problems in the master branch will be a surprise to me, problems in the dev branch probably won't surprise me.
+But, as a tester, you'll want to have Bundler install Squib from my repository. That would look like this: https://github.com/andymeneely/project-spider-monkey/blob/master/Gemfile. (Just line 4 - ignore the other stuff.) I tend to work with two main branches - dev and master. Master is more stable, dev is more bleeding edge. Problems in the master branch will be a surprise to me, problems in the dev branch probably won't surprise me.
 
 After changing your Gemfile, you'll need to run "bundle install". That will generate a "Gemfile.lock" file - that's Bundler's way of saying exactly what it's planning on using. You don't modify the Gemfile.lock, but you can look at it to see what version of Squib it's locked onto.
-
-Every time you want to pull from my repo, you can just run bundle install. To check what version you're running from within Squib, do print out Squib::VERSION. My pre-releases end with an "a".
-
-Hope that helps!
