@@ -82,11 +82,11 @@ To remove pre-release Squib versions, run `gem cleanup squib`. This will also re
 
 The Gemfile is a configuration file (technically it's a Ruby DSL) for a widely-used library in the Ruby community called Bundler. Bundler is a way of managing multiple RubyGems at once, and specifying exactly what you want. 
 
-Bundler is different from RubyGems. Technically, you CAN use RubyGems without Bundler (just gem install and your "require" statements will work), but the Gemfile lets you specify precisely what versions you want, and where to get them. If you're switching between different versions of gems (like with being tester!), then Bundler is the way to go. The Bundler website is here: http://bundler.io/.
+Bundler is different from RubyGems. Technically, you CAN use RubyGems without Bundler: just `gem install` what you need and your `require` statements will work. BUT Bundler helps you specify versions with the Gemfile, and where to get your gems. If you're switching between different versions of gems (like with being tester!), then Bundler is the way to go. The Bundler website is here: http://bundler.io/.
 
 # More about Squib and Gemfile
 
-By convention, your `Gemfile` should be in the root directory of your project. If you did squib new, there will be one created by default. Normally, a Squib project gemfile will look [like this](https://github.com/andymeneely/squib/blob/master/lib/squib/project_template/Gemfile). That configuration just pulls the Squib from RubyGems.
+By convention, your `Gemfile` should be in the root directory of your project. If you did `squib new`, there will be one created by default. Normally, a Squib project Gemfile will look [like this](https://github.com/andymeneely/squib/blob/master/lib/squib/project_template/Gemfile). That configuration just pulls the Squib from RubyGems.
 
 But, as a tester, you'll want to have Bundler install Squib from my repository. That would look like this: https://github.com/andymeneely/project-spider-monkey/blob/master/Gemfile. (Just line 4 - ignore the other stuff.) I tend to work with two main branches - dev and master. Master is more stable, dev is more bleeding edge. Problems in the master branch will be a surprise to me, problems in the dev branch probably won't surprise me.
 
