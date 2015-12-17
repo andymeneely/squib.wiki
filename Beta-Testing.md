@@ -6,7 +6,7 @@ Squib is a small operation. And programming is hard. So we need testers! In part
 The preferred way of doing this is to get Squib directly from my GitHub repository. Bundler makes this easy.
 
 # For the Impatient
-First, install bundler:
+If you are just starting out you'll need to install bundler:
 
 ```sh
 $ gem install bundler
@@ -60,6 +60,12 @@ puts Squib::VERSION # prints the Squib version to the console when you run this 
 # Rest of your Squib code...
 ```
 
+When you run your code, say `deck.rb`, you'll need to put `bundle exec` in front of it. Otherwise Ruby will just go with full releases (e.g. `0.8` instead of pre-releases, e.g. `0.9a`). That would look like this:
+
+```ruby
+$ bundle exec ruby deck.rb
+```
+
 If you need to know the exact commit of the build, you can see that commit hash in the generated `Gemfile.lock`. That `revision` field will tell you the *exact* version you're using, which can be helpful for debugging. That will look something like this: 
 
 ```yml
@@ -70,7 +76,7 @@ remote: git://github.com/andymeneely/squib
 
 To update to the latest from the repository, run `bundle up`.
 
-To remove pre-release Squib versions, run `gem cleanup squib`. This will also remove old Squib releases. 
+To remove Squib versions, run `gem cleanup squib`. This will also remove old Squib releases. 
 
 # About versions
 
@@ -83,8 +89,6 @@ To remove pre-release Squib versions, run `gem cleanup squib`. This will also re
 The Gemfile is a configuration file (technically it's a Ruby DSL) for a widely-used library in the Ruby community called Bundler. Bundler is a way of managing multiple RubyGems at once, and specifying exactly what you want. 
 
 Bundler is different from RubyGems. Technically, you CAN use RubyGems without Bundler: just `gem install` what you need and your `require` statements will work. BUT Bundler helps you specify versions with the Gemfile, and where to get your gems. If you're switching between different versions of gems (like with being tester!), then Bundler is the way to go. The Bundler website is here: http://bundler.io/.
-
-# More about Squib and Gemfile
 
 By convention, your `Gemfile` should be in the root directory of your project. If you did `squib new`, there will be one created by default. Normally, a Squib project Gemfile will look [like this](https://github.com/andymeneely/squib/blob/master/lib/squib/project_template/Gemfile). That configuration just pulls the Squib from RubyGems.
 
