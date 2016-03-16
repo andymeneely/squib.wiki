@@ -28,6 +28,7 @@
 
 **Squiblets**
   * [[Category specific template text]]
+  * [[Combining Multiple Columns]]
   * [[One Icon Per Location]]
   * [[One Location, Multiple Icons]]
   * [Google Sheets](Automatic-Google-Sheets-CSV-Export)
