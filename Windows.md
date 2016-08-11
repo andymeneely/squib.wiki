@@ -12,7 +12,9 @@
 # Known Issues & Solutions
 
 ## Use non-64 bit
-I recommend using the *non-64 bit* RubyInstaller at http://rubyinstaller.org. Both 32-bit and 64-bit have worked in our tests, but the Ruby community tends to do better with 32-bit support these days.
+I recommend using the *non-64 bit* RubyInstaller at http://rubyinstaller.org. 
+
+Squib seems to work with either 32-bit and 64-bit installation. The Ruby community tends to do better with 32-bit support these days, but this has improved greatly in recent years.
 
 ## Nokogiri issues
 If you get an error like `LoadError: cannot load such file -- nokogiri/nokogiri`, there's a known issue with Ruby 2.2 and Nokogiri (one of Squib's dependencies). Read the WTF-y issue here: https://github.com/sparklemotion/nokogiri/issues/1256. 
