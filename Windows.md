@@ -26,3 +26,7 @@ This should install `nokogiri-1.6.7.rc3-x64-mingw32`, and should fix the problem
 
 ## DevKit?
 You do not need to install DevKit to install Squib. If you want to hack on Squib, however, you will need DevKit to install its development dependencies. 
+
+## Windows Linux Subsystem?
+
+I followed these instructions to get set up: https://gorails.com/setup/windows/10. I went with rbenv after giving up on rvm and its insanity.
