@@ -11,23 +11,14 @@
 
 # Known Issues & Solutions
 
-## Use non-64 bit
-I recommend using the *non-64 bit* RubyInstaller at http://rubyinstaller.org. 
+## MSYS2?
+The new version from rubyinstaller.org for the Ruby 2.4 series has a new set of C compilers built in (instead of DevKit). TODO finish this...
 
-Squib seems to work with either 32-bit and 64-bit installation. The Ruby community tends to do better with 32-bit support these days, but this has improved greatly in recent years.
-
-## Nokogiri issues
-If you get an error like `LoadError: cannot load such file -- nokogiri/nokogiri`, there's a known issue with Ruby 2.2 and Nokogiri (one of Squib's dependencies). Read the WTF-y issue here: https://github.com/sparklemotion/nokogiri/issues/1256. 
-
-To work around this, the Nokogiri folks have a pre-release build that fixes this issue. Just run:
-
-```
-gem install nokogiri --pre
-```
-This should install `nokogiri-1.6.7.rc3-x64-mingw32`, and should fix the problem.
+## Nokogiri issues on Ruby 2.4
+Fix TBD
 
 ## DevKit?
-You do not need to install DevKit to install Squib. If you want to hack on Squib, however, you will need DevKit to install its development dependencies. 
+For Ruby 2.3 and below you might have the option to use DevKit. You do not need to install DevKit to install Squib. If you want to hack on Squib, however, you will need DevKit to install its development dependencies. 
 
 ## Windows Linux Subsystem?
 
