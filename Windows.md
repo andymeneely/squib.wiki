@@ -14,23 +14,11 @@
 ## MSYS2?
 The new version from rubyinstaller.org for the Ruby 2.4 series has a new set of C compilers built in (instead of DevKit). You should install these.
 
-## Nokogiri issues on Ruby 2.4
+## Nokogiri issues??
 
-As of June 21, 2017, the Nokogiri Gem (a gem Squib uses to parse Excel files) has not updated properly to work with Ruby 2.4 on Windows. 
+Nokogiri is the most hated gem in the Ruby community, and unfortunately Squib needs to depend on it. From time-to-time we have compatibility problems with Windows and Nokogiri. If you have problems, please reach out to us on StackOverflow (tags `squib` and `ruby`). Post your solutions here too. 
 
-They discuss how to fix this here: https://github.com/oneclick/rubyinstaller2/wiki/FAQ#user-content-update-install
-
-So the install sequence is:
-
-  1. Head over to http://rubyinstaller.org and get the latest Ruby. (64 bit for this example).
-  2. Install Ruby, making sure to indicate you add Ruby to your PATH
-  3. Open up a Command Prompt (Start Menu, type `cmd`)
-  4.Run `ridk exec pacman -S mingw-w64-x86_64-sqlite3 mingw-w64-x86_64-libxslt`
-  4. Run `gem install squib`
-  5. `cd` to the directory of your choosing
-  6. `squib new hello-world`
-  7. `cd hello-world`
-  8. `ruby deck.rb`
+As of now (June 21, 2017), all is quiet on the Nokogiri front. Hopefully...
 
 ## DevKit?
 For Ruby 2.3 and below you might have the option to use DevKit. You do not need to install DevKit to install Squib. If you want to hack on Squib, however, you will need DevKit to install its development dependencies. 
