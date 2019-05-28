@@ -42,6 +42,8 @@
   * [[Icon Library: FontAwesome]]
   * [[Icon Library: GameIcons]]
   * [[Combining Multiple Columns]]
+  * [[Combine Multiple CSV Files]]
+  * [[Switch card background or invert theme]]
 
 **Tools**
   * [[Squib + Git]]
