@@ -4,7 +4,7 @@ You could use something something like the following snippet to have one place t
 
 It's possible to use that for e.g. background color, text color or to choose the correct SVG for that color (e.g. white or black version of an image.
 
-```
+``` ruby
   # define the color, e.g. choose between white and black to quickly change the color for the cards.
   color = 'black'
 
