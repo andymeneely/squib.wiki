@@ -1,11 +1,11 @@
-Say you have different cards types with different colors/themes but you would like to be able to change the theme quickly without changing all parameters for each method in `Squib::Deck.new()`.
+Say you have different card types with different colors or themes but you would like to change the theme quickly without changing all parameters for each method inside `Squib::Deck.new()`.
 
-You could use something something like the following snippet to have one place to define the color/theme and use that in all map functions. The example inverts the color from white to black for one card type. Use a switch-statement inside the map function to differentiate multiple types.
+You could use something like the following snippet to have one place to define the color/theme and use that in all map functions. The example inverts the color from white to black for one card type. Use a switch-statement inside the map function to differentiate multiple types.
 
-It's possible to use that for e.g. background color, text color or to choose the correct SVG for that color (e.g. white or black version of an image.
+It's possible to use that for e.g. background color, text color or to choose the correct SVG for that color scheme (e.g. use the white or the black version of an image).
 
 ``` ruby
-  # define the color, e.g. choose between white and black to quickly change the color for the cards.
+  # define the color, e.g. choose between white and black to quickly change the color scheme for the cards.
   color = 'black'
 
   background_color = all_cards['Type'].map { |t|
