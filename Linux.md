@@ -1,16 +1,15 @@
-No known installation issues. Just do the regular `gem install squib` and it should work. 
-
-Happy installing!
+Do the regular `gem install squib` and it should work.
 
 If you have learned something about install Squib on Linux - hit that edit button and document it here for future Squibsters.
 
+If your run into troubles, try install first some required packages.
 
-I'm not a ruby developer so had to do a few extra commands to get this to work on Ubuntu 17.04
+For Debian-based distros, try the following (e.g. installing rake through `gem install`):
 
-> sudo apt-get install ruby
-
-> sudo apt-get install ruby-dev
-
-> sudo gem install rake
-
-> sudo gem install squib
+``` zsh
+sudo apt-get install build-essential
+sudo apt-get install ruby
+sudo apt-get install ruby-dev
+sudo gem install rake
+sudo gem install squib
+```
