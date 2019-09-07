@@ -13,3 +13,11 @@ sudo apt-get install ruby-dev
 sudo gem install rake
 sudo gem install squib
 ```
+
+Use the snippet inside a root shell
+
+```
+apt -y install build-essential ruby ruby-dev
+gem install rake
+gem install squib
+```
