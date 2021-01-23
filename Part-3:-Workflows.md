@@ -1,0 +1,1 @@
+* Automated [spreadsheet -> squib -> Tabletop Simulator](https://tothgames.com/posts/generating-cards/) workflow tutorial
