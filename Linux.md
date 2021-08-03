@@ -21,3 +21,5 @@ apt -y install build-essential ruby ruby-dev
 gem install rake
 gem install squib
 ```
+
+For Arch-based distros, you might need to install `ruby-rake`.
