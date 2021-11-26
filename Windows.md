@@ -1,6 +1,6 @@
 # Install from rubyinstaller.org
 
-  1. Head over to http://rubyinstaller.org and get the latest Ruby. 32 or 64 bit doesn't matter.
+  1. Head over to [http://rubyinstaller.org](https://linkify.me/u4hi3rI) and get the latest Ruby. 32 or 64 bit doesn't matter.
   2. Install Ruby, making sure to indicate you add Ruby to your PATH. For Ruby 2.4+ you will be asked if you want MSYS2 - keep that box checked. A command prompt will come up with three options about MSYS2 - choose (3), MSYS2 and MINGW devleopment toolchain. This will start up _another_ installer to install MSYS2. Once this is all done, you have Ruby!
   3. Open up a Command Prompt (Start Menu, type `cmd`)
   4. Run `gem install squib`
