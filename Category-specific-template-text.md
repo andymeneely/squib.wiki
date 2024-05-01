@@ -17,9 +17,9 @@ Then, add an empty array to the `data` hash in the `Deck` block to hold the "fla
 
 ```ruby
 data['FlavorText'] = []
-data['Type'].each { |thetype|
+data['Type'].each do |thetype|
 	data['FlavorText'].push flavortext.fetch(thetype.downcase.sub(/\s/,''))
-}
+end
 ```
 
 Now your `data` hash includes an array of `FlavorText` strings to match each card.
